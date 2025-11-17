@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+    height: 90vh;
+    background-color: bisque;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-card{
+    width: 700px;
+    height: 500px;
+    background-color: beige;
+    border-radius: 50px;
+    display: block;
+    justify-content: center;
+    padding-top: 10px;
+    box-shadow: 1px 6px 18px 0 rgba(0, 0, 0, 1);
+}
+
+.socials{
+    background-color: lightgray;
+    padding: 10px;
+    justify-content: space-evenly;
+    display: flex;
+
+}
+
+img{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px;
+    
+}
+img :hover{
+    transition: (0.5s);
+}
+
+button{
+    border: none;
+    border-radius: 5px;
+    background-color: #0077ff;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+p{
+    font-size: large;
+    font-weight: bolder;
+    border: solid black 2px;
+    padding: 10px;
+}
+
+i{
+    cursor: pointer;
+}
+
+i :hover{
+    color: #0077ff;
+    transition: 0.5s;
+}

@@ -1,0 +1,48 @@
+
+.side-bar{
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 400px;
+    padding: 10px;
+    border-radius: 20px;   
+}
+
+p{
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+}
+
+p:hover{
+    transition: (0.5ms);
+    background-color: aqua;
+}
+
+li:hover{
+    transition: (0.5ms);
+    background-color: aqua;
+}
+
+#toggle:checked ~ .side-bar{
+    display: none;
+}
+
+#toggle:checked ~ .open{
+    display: block;
+}
+
+.open{
+    display: none;
+}
+
+#toggle:checked ~ .close{
+    display: none;
+}
+
+
+#toggle{
+    display: none;
+}
